@@ -23,7 +23,7 @@ body {
   color: var(--ink);
   font-family: "Helvetica Neue", "Segoe UI", "PingFang SC", "Hiragino Sans GB",
     "Noto Sans CJK SC", sans-serif;
-  line-height: 1.65;
+  line-height: 1.5;
 }
 
 img {
@@ -51,8 +51,12 @@ h3 {
   font-weight: 600;
 }
 
+.hero-side {
+  justify-self: end;
+}
+
 .site-shell {
-  width: min(1120px, calc(100% - 40px));
+  width: min(1040px, calc(100% - 36px));
   margin: 0 auto;
 }
 
@@ -60,13 +64,13 @@ h3 {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
-  padding: 30px 0 18px;
+  gap: 20px;
+  padding: 20px 0 12px;
   border-bottom: 1px solid var(--line);
 }
 
 .brand {
-  font-size: 1.18rem;
+  font-size: 1.06rem;
   font-weight: 700;
   letter-spacing: 0.01em;
 }
@@ -74,9 +78,9 @@ h3 {
 .site-nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 22px;
+  gap: 16px;
   color: var(--muted);
-  font-size: 0.96rem;
+  font-size: 0.9rem;
 }
 
 .site-nav a:hover,
@@ -90,31 +94,31 @@ h3 {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 270px;
-  gap: 52px;
+  grid-template-columns: minmax(0, 1fr) 210px;
+  gap: 34px;
   align-items: start;
-  padding: 48px 0 36px;
+  padding: 30px 0 22px;
 }
 
 .eyebrow {
-  margin-bottom: 10px;
+  margin-bottom: 6px;
   color: var(--muted);
-  font-size: 0.82rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
 .hero h1 {
-  margin-bottom: 12px;
-  font-size: clamp(2.8rem, 5vw, 4rem);
+  margin-bottom: 8px;
+  font-size: clamp(2.2rem, 4vw, 3.1rem);
   line-height: 1.04;
 }
 
 .hero-subtitle {
-  margin-bottom: 16px;
+  margin-bottom: 10px;
   color: var(--accent);
-  font-size: 1.12rem;
+  font-size: 1rem;
   font-weight: 600;
 }
 
@@ -127,27 +131,27 @@ h3 {
 }
 
 .hero-text {
-  max-width: 720px;
-  margin-bottom: 22px;
-  font-size: 1.02rem;
+  max-width: 680px;
+  margin-bottom: 14px;
+  font-size: 0.95rem;
 }
 
 .link-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 8px;
 }
 
 .link-row a,
 .paper-links a {
   display: inline-flex;
   align-items: center;
-  min-height: 34px;
-  padding: 0 13px;
+  min-height: 29px;
+  padding: 0 10px;
   border: 1px solid var(--line);
   border-radius: 6px;
   background: var(--panel);
-  font-size: 0.92rem;
+  font-size: 0.84rem;
   transition:
     border-color 160ms ease,
     color 160ms ease,
@@ -162,12 +166,13 @@ h3 {
 }
 
 .portrait-card {
-  width: 270px;
-  height: 340px;
+  margin: 0;
+  width: 210px;
+  height: 260px;
   overflow: hidden;
   border: 1px solid var(--line);
   background: var(--panel);
-  border-radius: 14px;
+  border-radius: 10px;
   box-shadow: var(--shadow);
 }
 
@@ -175,21 +180,21 @@ h3 {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 25%;
+  object-position: 58% center;
 }
 
 .section-grid {
   display: grid;
-  grid-template-columns: 170px minmax(0, 1fr);
-  gap: 30px;
-  padding: 28px 0;
+  grid-template-columns: 145px minmax(0, 1fr);
+  gap: 22px;
+  padding: 18px 0;
   border-top: 1px solid var(--line);
 }
 
 .section-label p {
   margin: 0;
   color: var(--ink);
-  font-size: 0.9rem;
+  font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -197,7 +202,7 @@ h3 {
 
 .section-content {
   display: grid;
-  gap: 18px;
+  gap: 12px;
 }
 
 .research-text {
@@ -205,37 +210,37 @@ h3 {
 }
 
 .info-card {
-  padding: 22px 24px;
+  padding: 14px 16px;
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: 10px;
   background: var(--panel);
   box-shadow: var(--shadow);
 }
 
 .timeline-item {
   display: grid;
-  grid-template-columns: 160px minmax(0, 1fr);
-  gap: 20px;
+  grid-template-columns: 132px minmax(0, 1fr);
+  gap: 14px;
   align-items: start;
 }
 
 .timeline-item + .timeline-item {
-  margin-top: 20px;
-  padding-top: 20px;
+  margin-top: 12px;
+  padding-top: 12px;
   border-top: 1px solid var(--line);
 }
 
 .institution-entry {
   display: grid;
-  grid-template-columns: 54px minmax(0, 1fr);
-  gap: 14px;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 10px;
   align-items: start;
 }
 
 .institution-logo {
-  width: 54px;
-  height: 54px;
-  padding: 5px;
+  width: 42px;
+  height: 42px;
+  padding: 4px;
   border: 1px solid var(--line);
   border-radius: 8px;
   background: #ffffff;
@@ -246,19 +251,19 @@ h3 {
 .paper-meta span {
   display: inline-flex;
   align-items: center;
-  min-height: 28px;
-  padding: 0 10px;
+  min-height: 23px;
+  padding: 0 8px;
   border: 1px solid var(--line);
   border-radius: 4px;
   background: var(--soft);
-  font-size: 0.82rem;
+  font-size: 0.74rem;
   font-weight: 600;
   color: var(--muted);
 }
 
 .info-card h2 {
-  margin-bottom: 8px;
-  font-size: 1.2rem;
+  margin-bottom: 4px;
+  font-size: 1.02rem;
 }
 
 .inline-link {
@@ -267,16 +272,16 @@ h3 {
 
 .dual-stack {
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  gap: 14px;
 }
 
 .service-list {
   display: grid;
-  gap: 8px;
+  gap: 4px;
 }
 
 .service-item {
-  grid-template-columns: 160px minmax(0, 1fr);
+  grid-template-columns: 132px minmax(0, 1fr);
 }
 
 .service-role {
@@ -290,34 +295,34 @@ h3 {
 }
 
 .award-list li + li {
-  margin-top: 8px;
+  margin-top: 4px;
 }
 
 .paper-item {
   display: grid;
-  grid-template-columns: 260px minmax(0, 1fr);
-  gap: 24px;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 16px;
   align-items: stretch;
-  padding: 18px;
+  padding: 12px;
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: 10px;
   background: var(--panel);
   box-shadow: var(--shadow);
 }
 
 .paper-item:last-child {
-  padding-bottom: 18px;
+  padding-bottom: 12px;
 }
 
 .paper-thumb {
   display: grid;
   place-items: center;
-  width: 260px;
-  height: 156px;
+  width: 180px;
+  height: 108px;
   overflow: hidden;
   border: 1px solid var(--line);
   background: var(--soft);
-  border-radius: 10px;
+  border-radius: 8px;
 }
 
 .paper-thumb img {
@@ -335,35 +340,36 @@ h3 {
 .paper-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 10px;
+  gap: 6px;
+  margin-bottom: 6px;
 }
 
 .paper-copy h2 {
-  margin-bottom: 8px;
-  font-size: 1.24rem;
-  line-height: 1.28;
+  margin-bottom: 5px;
+  font-size: 1.06rem;
+  line-height: 1.25;
 }
 
 .citation {
   margin-bottom: 0;
+  font-size: 0.9rem;
 }
 
 .paper-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 12px;
+  gap: 8px;
+  margin-top: 8px;
 }
 
 .site-footer {
   display: flex;
   justify-content: flex-end;
-  gap: 18px;
-  padding: 24px 0 42px;
+  gap: 14px;
+  padding: 18px 0 30px;
   border-top: 1px solid var(--line);
   color: var(--muted);
-  font-size: 0.94rem;
+  font-size: 0.88rem;
 }
 
 @media (max-width: 920px) {
@@ -381,6 +387,10 @@ h3 {
     width: 100%;
   }
 
+  .hero-side {
+    justify-self: stretch;
+  }
+
   .institution-entry {
     grid-template-columns: 48px minmax(0, 1fr);
   }
@@ -391,17 +401,17 @@ h3 {
   }
 
   .paper-item:last-child {
-    padding-bottom: 18px;
+    padding-bottom: 12px;
   }
 
   .paper-thumb {
-    height: 190px;
+    height: 160px;
   }
 }
 
 @media (max-width: 640px) {
   .site-shell {
-    width: min(100% - 24px, 1080px);
+    width: min(100% - 24px, 1040px);
   }
 
   .site-header,
@@ -411,15 +421,17 @@ h3 {
   }
 
   .hero {
-    gap: 24px;
-    padding-top: 28px;
+    gap: 18px;
+    padding-top: 22px;
   }
 
   .portrait-card {
-    height: 300px;
+    width: min(100%, 300px);
+    height: 230px;
+    justify-self: center;
   }
 
   .paper-thumb {
-    height: 170px;
+    height: 145px;
   }
 }
