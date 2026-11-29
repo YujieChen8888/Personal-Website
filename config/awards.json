@@ -1,0 +1,62 @@
+{
+  "enabled": true,
+  "items": [
+    {
+      "title": "National Scholarship",
+      "organization": "Ministry of Education",
+      "year": "2024",
+      "icon": "crown",
+      "description": "Highest national-level undergraduate scholarship"
+    },
+    {
+      "title": "National First Prize",
+      "organization": "CUMCM · Team Leader",
+      "badge": "Top 0.5%",
+      "icon": "trophy"
+    },
+    {
+      "title": "Meritorious Winner",
+      "organization": "MCM · Team Leader",
+      "badge": "Top 6%",
+      "icon": "sparkles"
+    },
+    {
+      "title": "National First Prize",
+      "organization": "Statistical Modeling · Team Leader",
+      "badge": "Top 10%",
+      "icon": "medal",
+      "description": "Among national finalists"
+    },
+    {
+      "title": "First-Class Scholarship",
+      "organization": "DUFE",
+      "badge": "Rank 1/60",
+      "icon": "award"
+    },
+    {
+      "title": "National Inspirational Scholarship",
+      "organization": "Ministry of Education",
+      "year": "2023",
+      "icon": "award"
+    },
+    {
+      "title": "National Bronze Award",
+      "organization": "Internet+ Innovation",
+      "badge": "Bronze",
+      "icon": "rocket"
+    },
+    {
+      "title": "National Project Grant",
+      "organization": "Innovation & Entrepreneurship",
+      "badge": "National",
+      "icon": "sparkles"
+    },
+    {
+      "title": "Provincial Third Prize",
+      "organization": "Challenge Cup · Liaoning",
+      "badge": "Provincial",
+      "icon": "medal"
+    }
+  ]
+}
+

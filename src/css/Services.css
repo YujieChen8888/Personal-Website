@@ -1,0 +1,6 @@
+.services-group + .services-group { margin-top: 1rem; }
+.services-group-title { margin: .75rem 0 .35rem; color: #626775; font-size: .85rem; font-weight: 600; }
+.services-section .awards-list .academic-item { grid-template-columns: 28px minmax(0, 1fr); }
+@media (max-width: 720px) {
+  .services-section .awards-list .academic-item { grid-template-columns: 24px minmax(0, 1fr); }
+}

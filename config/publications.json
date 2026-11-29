@@ -1,0 +1,113 @@
+[
+  {
+    "id": "counterfactual-load-forecasting",
+    "image": "assets/img/papers/counterfactual-load-forecasting.png",
+    "title": "Counterfactual Load Forecasting with LLM-Structured Events and Representation Learning",
+    "authors": [
+      { "text": "Yujie Chen", "strong": true },
+      { "text": ", Yifei Gao, Runyao Yu, Yuhe Wu, Guangyu Wang, Yue Chen, and Tongxin Li" }
+    ],
+    "venue": "Applied Energy 2026",
+    "venueType": "journal",
+    "tags": ["Load Forecasting", "Large Language Models", "Representation Learning"],
+    "link": "https://www.sciencedirect.com/science/article/abs/pii/S0306261926012109",
+    "links": [
+      { "label": "Project", "url": "https://yujiechen8888.github.io/counterfactual-load-forecasting-web/" }
+    ],
+    "citation": "Yujie Chen, Yifei Gao, Runyao Yu, Yuhe Wu, Guangyu Wang, Yue Chen, and Tongxin Li. Counterfactual Load Forecasting with LLM-Structured Events and Representation Learning. Applied Energy, 425:128554, 2026."
+  },
+  {
+    "id": "pv-weather-correction",
+    "image": "assets/img/papers/pv-weather-correction.png",
+    "title": "Enhancing PV Power Forecasting Accuracy through Nonlinear Weather Correction Based on Multi-Task Learning",
+    "authors": [
+      { "text": "Zhirui Tian, " },
+      { "text": "Yujie Chen*", "strong": true },
+      { "text": " (co-first author), and Guangyu Wang" }
+    ],
+    "venue": "Applied Energy 2025",
+    "venueType": "journal",
+    "tags": ["PV Power Forecasting", "Weather Correction", "Multi-Task Learning"],
+    "link": "https://doi.org/10.1016/j.apenergy.2025.125525",
+    "citation": "Zhirui Tian, Yujie Chen* (co-first author), and Guangyu Wang. Enhancing PV Power Forecasting Accuracy through Nonlinear Weather Correction Based on Multi-Task Learning. Applied Energy, 386:125525, 2025."
+  },
+  {
+    "id": "crude-oil-forecasting",
+    "image": "assets/img/papers/crude-oil-forecasting.jpg",
+    "title": "A Crude Oil Price Forecasting Framework Based on Constraint Guarantee and Pareto Front Shrinking Strategy",
+    "authors": [
+      { "text": "Yujie Chen", "strong": true },
+      { "text": " and Zhirui Tian*" }
+    ],
+    "venue": "Applied Soft Computing 2025",
+    "venueType": "journal",
+    "tags": ["Crude Oil Forecasting", "Constraint Guarantee", "Pareto Front"],
+    "link": "https://doi.org/10.1016/j.asoc.2025.112996",
+    "citation": "Yujie Chen and Zhirui Tian*. A Crude Oil Price Forecasting Framework Based on Constraint Guarantee and Pareto Front Shrinking Strategy. Applied Soft Computing, 112996, 2025."
+  },
+  {
+    "id": "mrinn",
+    "image": "assets/img/papers/mrinn-model.png",
+    "title": "A Market-Rule-Informed Neural Network for Efficient Imbalance Electricity Price Forecasting",
+    "authors": [
+      { "text": "Runyao Yu, Julia Lin, Derek W. Bunn, Jochen Stiasny, Wentao Wang, " },
+      { "text": "Yujie Chen", "strong": true },
+      { "text": ", Tara Esterl, Peter Palensky, and Jochen L. Cremer" }
+    ],
+    "venue": "Advanced Engineering Informatics 2026",
+    "venueType": "journal",
+    "tags": ["Electricity Price Forecasting", "Neural Networks", "Market Rules"],
+    "link": "https://www.sciencedirect.com/science/article/abs/pii/S1474034626007755",
+    "links": [
+      { "label": "Project", "url": "https://runyao-yu.github.io/MRINN/" }
+    ],
+    "citation": "Runyao Yu, Julia Lin, Derek W. Bunn, Jochen Stiasny, Wentao Wang, Yujie Chen, Tara Esterl, Peter Palensky, and Jochen L. Cremer. A Market-Rule-Informed Neural Network for Efficient Imbalance Electricity Price Forecasting. Advanced Engineering Informatics, 76:105083, 2026."
+  },
+  {
+    "id": "electricity-price-forecasting-review",
+    "image": "assets/img/papers/electricity-price-review.png",
+    "title": "Deep Learning for Electricity Price Forecasting: A Review of Day-Ahead, Intraday, and Balancing Electricity Markets",
+    "authors": [
+      { "text": "Runyao Yu, Derek W. Bunn, Julia Lin, Jochen Stiasny, Fabian Leimgruber, Tara Esterl, Yuchen Tao, Lianlian Qi, " },
+      { "text": "Yujie Chen", "strong": true },
+      { "text": ", Wentao Wang, et al." }
+    ],
+    "venue": "European Energy Market 2026",
+    "venueType": "conference",
+    "tags": ["Electricity Price Forecasting", "Deep Learning", "Review"],
+    "link": "https://ieeexplore.ieee.org/abstract/document/11589893",
+    "links": [
+      { "label": "arXiv", "url": "https://arxiv.org/abs/2602.10071" }
+    ],
+    "citation": "Runyao Yu, Derek W. Bunn, Julia Lin, Jochen Stiasny, Fabian Leimgruber, Tara Esterl, Yuchen Tao, Lianlian Qi, Yujie Chen, Wentao Wang, et al. Deep Learning for Electricity Price Forecasting: A Review of Day-Ahead, Intraday, and Balancing Electricity Markets. EEM 2026, accepted."
+  },
+  {
+    "id": "pearl",
+    "image": "assets/img/papers/pearl-intro-photo.jpg",
+    "title": "PEARL: A Physics-Enhanced Adaptive Residual Learning Framework for PV Modeling",
+    "authors": [
+      { "text": "Yikai Lu, " },
+      { "text": "Yujie Chen", "strong": true },
+      { "text": ", and Tongxin Li" }
+    ],
+    "venue": "IEEE PES International Meeting 2026",
+    "venueType": "conference",
+    "tags": ["PV Modeling", "Physics-Enhanced Learning", "Residual Learning"],
+    "link": "https://doi.org/10.1109/PESIM67009.2026.11438881",
+    "citation": "Yikai Lu, Yujie Chen, and Tongxin Li. PEARL: A Physics-Enhanced Adaptive Residual Learning Framework for PV Modeling. 2026 IEEE PES International Meeting (PES IM), pp. 1-5, 2026."
+  },
+  {
+    "id": "prism",
+    "image": "assets/img/papers/prism-llm-hallucinations.png",
+    "title": "PRISM: Probing Reasoning, Instruction, and Source Memory in LLM Hallucinations",
+    "authors": [
+      { "text": "Yuhe Wu, Guangyu Wang, Yuran Chen, Jiatong Zhang, Yutong Zhang, " },
+      { "text": "Yujie Chen", "strong": true },
+      { "text": ", Jiaming Shang, Guang Zhang, and Zhuang Liu" }
+    ],
+    "venue": "ACL Main Conference 2026",
+    "venueType": "conference",
+    "tags": ["Large Language Models", "Hallucinations", "Trustworthy AI"],
+    "citation": "Yuhe Wu, Guangyu Wang, Yuran Chen, Jiatong Zhang, Yutong Zhang, Yujie Chen, Jiaming Shang, Guang Zhang, and Zhuang Liu. PRISM: Probing Reasoning, Instruction, and Source Memory in LLM Hallucinations. ACL 2026 Main Conference, 2026."
+  }
+]

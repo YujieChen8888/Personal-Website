@@ -1,0 +1,20 @@
+{
+  "paragraphs": [
+    [
+      { "text": "Hi, I'm " },
+      { "text": "Yujie Chen", "strong": true },
+      { "text": ", a first-year Ph.D. student in Computer Science at " },
+      { "text": "The Chinese University of Hong Kong, Shenzhen", "strong": true },
+      { "text": "." }
+    ],
+    [
+      { "text": "I work on " },
+      { "text": "learning-based forecasting for energy systems and markets", "strong": true },
+      { "text": ", with recent research spanning photovoltaic power forecasting, electricity price forecasting, crude oil forecasting, hybrid physical-data models, and trustworthy evaluation of large language models." }
+    ],
+    [
+      { "text": "Research Interests: ", "strong": true },
+      { "text": "Energy forecasting, time-series learning, electricity markets, trustworthy AI, and hybrid physical-data modeling." }
+    ]
+  ]
+}

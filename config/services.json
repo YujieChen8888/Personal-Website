@@ -1,0 +1,21 @@
+{
+  "academic": [
+    {
+      "role": "Reviewer",
+      "organization": "Applied Energy"
+    },
+    {
+      "role": "Reviewer",
+      "organization": "IEEE Transactions on Sustainable Energy"
+    }
+  ],
+  "social": [
+    {
+      "role": "Vice President",
+      "organization": "Yixing Association",
+      "period": "2023.09 — 2026.07",
+      "location": "Dalian, Liaoning, China",
+      "description": "Organized and managed innovation and entrepreneurship projects."
+    }
+  ]
+}

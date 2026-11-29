@@ -1,0 +1,31 @@
+[
+  {
+    "organization": "School of Data Science, CUHK-Shenzhen",
+    "logo": "assets/img/logo/cuhksz.png",
+    "period": "2024.09 — Present",
+    "location": "Shenzhen, China",
+    "role": "Research Assistant",
+    "details": []
+  },
+  {
+    "organization": "Medical Artificial Intelligence Lab, Westlake University",
+    "logo": "assets/img/logo/wlu.png",
+    "period": "2024.08 — 2024.09",
+    "location": "Hangzhou, China",
+    "role": "Visiting Student",
+    "details": []
+  },
+  {
+    "organization": "Key Laboratory of Big Data Management, Optimization and Decision",
+    "logo": "assets/img/logo/dufe.png",
+    "period": "2023.09 — 2025.06",
+    "location": "Dalian, Liaoning, China",
+    "role": "Team Member",
+    "details": [
+      {
+        "label": "Project:",
+        "text": "Developed the bionic robot real-time dialogue system."
+      }
+    ]
+  }
+]

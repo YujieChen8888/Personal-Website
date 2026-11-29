@@ -1,0 +1,136 @@
+.academic-section { margin: 1rem 0; scroll-margin-top: 80px; text-align: left; }
+.academic-section > .card-title { margin: 0 0 .3rem; line-height: 1.15; }
+.academic-list { list-style: none; padding: 0; margin: 0; }
+.academic-details { min-width: 0; }
+.academic-item-heading h3 { margin: 0; color: #30323b; font-size: .98rem; font-weight: 600; line-height: 1.5; overflow-wrap: anywhere; }
+.academic-section .academic-subtitle { margin: .3rem 0 0; color: #626775; font-size: .85rem; line-height: 1.6; text-align: left; }
+.academic-section .academic-description { margin: .45rem 0 0; color: #737783; font-size: .8rem; line-height: 1.7; text-align: left; }
+
+/* School emblem and a two-line record; no parallel cards or oversized dates. */
+.education-path { display: grid; gap: .55rem; }
+.education-path .academic-item { display: grid; grid-template-columns: 28px minmax(0,1fr); gap: 0 .75rem; align-items: start; padding: .9rem 1rem; border: 1px solid #e4e7ef; border-radius: 12px; background: #fff; box-shadow: 0 7px 22px rgba(48, 50, 59, 0.045); }
+.school-emblem { display: grid; place-items: center; width: 28px; height: 28px; color: var(--theme-color-soft); }
+.school-emblem svg { width: 21px; height: 21px; stroke-width: 1.35; }
+.education-meta { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .2rem 1rem; margin-top: .2rem; }
+.education-degree { color: var(--theme-text-color); font-size: .85rem; line-height: 1.5; }
+.education-period { color: #797d88; font-size: .74rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.academic-location { grid-column: 2; color: #797d88; font-size: .75rem; margin-top: .3rem; }
+
+/* Compact honors rows align with the education text without adding card chrome. */
+.awards-list { display: grid; gap: 0; padding: .1rem .9rem; }
+.awards-list .academic-item { display: grid; grid-template-columns: 28px minmax(0,1fr) auto; gap: .75rem; align-items: start; padding: .65rem 0; }
+.awards-list .academic-item + .academic-item { border-top: 1px solid #edf0f5; }
+.honor-emblem { display: grid; place-items: center; width: 28px; height: 24px; color: var(--theme-color-soft); }
+.honor-emblem svg { width: 17px; height: 17px; stroke-width: 1.4; fill: none; }
+.awards-list .academic-item-heading h3 { font-size: .9rem; font-weight: 600; line-height: 1.55; }
+.award-year { padding-top: .15rem; font-size: .74rem; color: #797d88; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.awards-list .academic-subtitle { font-size: .8rem; }
+@media (max-width: 720px) {
+  .education-path .academic-item { grid-template-columns: 24px minmax(0,1fr); gap: .6rem; padding: .75rem; }
+  .school-emblem { width: 24px; height: 26px; }
+  .school-emblem svg { width: 20px; height: 20px; }
+  .education-meta { gap: .2rem .6rem; }
+  .awards-list { padding-inline: .75rem; }
+  .awards-list .academic-item { grid-template-columns: 24px minmax(0,1fr) auto; gap: .6rem; padding: .5rem 0; }
+  .honor-emblem { width: 24px; }
+}
+
+.awards-section > .card-title { margin-bottom: .85rem; }
+.award-windows {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: .75rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.award-window {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #e3e6ef;
+  border-radius: 13px;
+  background: linear-gradient(145deg, #fff 25%, #fafaff 100%);
+  box-shadow: 0 6px 18px rgba(48, 50, 59, .045);
+  transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+.award-window::after {
+  content: "";
+  position: absolute;
+  top: -42px;
+  right: -38px;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: var(--theme-color-surface-strong);
+  opacity: .5;
+  pointer-events: none;
+}
+.award-window:hover {
+  transform: translateY(-5px) rotate(-.35deg);
+  border-color: var(--theme-color-pale);
+  box-shadow: 0 14px 30px rgba(88, 96, 155, .12);
+}
+.award-window:nth-child(even):hover { transform: translateY(-5px) rotate(.35deg); }
+.award-window-top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 30px;
+  padding: 0 .65rem;
+  border-bottom: 1px solid #eceef4;
+  background: rgba(245, 246, 250, .72);
+}
+.award-window-dots { display: flex; gap: 4px; }
+.award-window-dots i { width: 5px; height: 5px; border-radius: 50%; background: #d5d8e3; }
+.award-window-dots i:first-child { background: #e7b9b4; }
+.award-window-dots i:nth-child(2) { background: #e7d5a4; }
+.award-window-dots i:last-child { background: #b8d4c3; }
+.award-badge {
+  padding: .14rem .45rem;
+  border: 1px solid var(--theme-color-translucent);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--theme-text-color);
+  font-size: .62rem;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+.award-window-main { display: flex; align-items: center; gap: .7rem; padding: .85rem .85rem .75rem; }
+.award-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 36px;
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  background: #fff4d9;
+  color: #ae7c22;
+  box-shadow: inset 0 0 0 1px rgba(174, 124, 34, .08);
+}
+.award-icon svg { width: 20px; height: 20px; stroke-width: 1.7; }
+.award-icon-sparkles { background: #f0edff; color: #7568b4; }
+.award-icon-medal { background: #eaf2ff; color: #5b7fa9; }
+.award-icon-rocket { background: #fff0e8; color: #b97753; }
+.award-icon-award { background: #eaf6ef; color: #558a6d; }
+.award-window-copy { min-width: 0; }
+.award-window-copy h3 { margin: 0; color: #30323b; font-size: .86rem; font-weight: 650; line-height: 1.4; text-wrap: pretty; }
+.award-window-copy p { margin: .2rem 0 0; color: #858a99; font-size: .69rem; line-height: 1.45; }
+.award-window-note { margin: 0; padding: 0 .85rem .75rem; color: #777d8d; font-size: .67rem; line-height: 1.45; }
+.award-window:hover .award-icon svg { animation: award-icon-play .55s ease; }
+@keyframes award-icon-play {
+  0%, 100% { transform: rotate(0) scale(1); }
+  35% { transform: rotate(-10deg) scale(1.12); }
+  70% { transform: rotate(7deg) scale(1.08); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .award-window, .award-window:hover, .award-window:nth-child(even):hover { transform: none; transition: none; }
+  .award-window:hover .award-icon svg { animation: none; }
+}
+@media (max-width: 560px) {
+  .award-windows { grid-template-columns: 1fr; gap: .65rem; }
+  .award-window-main { padding-block: .75rem; }
+}

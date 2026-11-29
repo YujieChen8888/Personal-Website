@@ -1,0 +1,38 @@
+{
+  "name": "Yujie Chen",
+  "title": "First-year Ph.D. Student",
+  "profileImage": "assets/img/portrait.jpg",
+  "brandLogo": "assets/yujie-chen-logo.svg",
+  "descriptions": [
+    {
+      "icon": "graduation",
+      "text": "Ph.D. in Computer Science"
+    },
+    {
+      "icon": "school",
+      "text": "The Chinese University of Hong Kong, Shenzhen"
+    },
+    {
+      "icon": "sparkles",
+      "text": "Energy Forecasting · Time-Series Learning · Trustworthy AI"
+    }
+  ],
+  "primaryLinks": [],
+  "socialLinks": [
+    {
+      "label": "Email",
+      "icon": "email",
+      "url": "mailto:226040062@link.cuhk.edu.cn"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/YujieChen8888"
+    },
+    {
+      "label": "Google Scholar",
+      "icon": "scholar",
+      "url": "https://scholar.google.com/citations?user=6eAZ5lYAAAAJ&hl=en"
+    }
+  ]
+}

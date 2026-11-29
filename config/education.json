@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "items": [
+    {
+      "institution": "The Chinese University of Hong Kong, Shenzhen",
+      "degree": "Ph.D. in Computer Science",
+      "period": "2026 Fall — Present",
+      "location": "Shenzhen, China"
+    },
+    {
+      "institution": "Dongbei University of Finance and Economics",
+      "degree": "B.Sc. in Economics and Statistics",
+      "period": "2022.09 — 2026.07",
+      "location": "Dalian, China",
+      "description": "GPA: 4.42/5.0 · Rank: 1/60"
+    }
+  ]
+}

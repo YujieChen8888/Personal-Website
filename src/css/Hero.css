@@ -1,0 +1,121 @@
+.profile-pic{
+    display: block;
+    width: 88%;
+    height: auto;
+    margin: 0 auto;
+    border: 1px solid rgba(88, 96, 155, 0.1);
+    border-radius: 18px;
+    box-shadow: 0 16px 40px rgba(48, 50, 59, 0.1);
+}
+.hero-grid{
+}
+
+@media (max-width: 1100px) {
+    .profile-pic{
+        width: min(58%, 235px);
+        margin-top: 3rem;
+    }
+
+    .meta-description {
+        width: 100%;
+    }
+
+    .meta-description-row {
+        justify-content: center;
+    }
+}
+
+.hero-meta{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.meta-name{
+    font-weight: 900;
+    font-size: 1.5rem;
+    font-style: italic;
+}
+.meta-description{
+    display: grid;
+    gap: 0.42rem;
+    width: min(100%, 24rem);
+    margin: 1rem 0;
+    font-size: 0.82rem;
+    color: #7b8191;
+}
+
+.meta-description-row {
+    display: flex;
+    align-items: center;
+    gap: 0.48rem;
+    max-width: 100%;
+    line-height: 1.35;
+}
+
+.meta-description-row span {
+    min-width: 0;
+}
+
+.meta-description-row svg {
+    width: 1rem;
+    height: 1rem;
+    flex: 0 0 auto;
+    color: var(--theme-text-color);
+    stroke-width: 1.8;
+}
+.meta-linkitem{
+    margin-bottom: 0.5rem;
+    cursor: pointer;
+    background-color: var(--theme-color-surface);
+    border-radius: 8px;
+    padding: 4px 12px;
+    color: var(--theme-text-color);
+    font-family: 'Sigmar One', serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 15rem;
+}
+
+.contact-small{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 0.85rem;
+    margin-top: 1rem;
+}
+.meta-link{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.icon-link{
+    display: grid;
+    place-items: center;
+    width: 2.15rem;
+    height: 2.15rem;
+    border: 1px solid transparent;
+    border-radius: 50%;
+    background: var(--theme-color-surface);
+    font-size: 1.25rem;
+    color: var(--theme-text-color);
+    transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+.icon-link:hover {
+    transform: translateY(-2px);
+    border-color: var(--theme-color-pale);
+    background: var(--theme-color-surface-strong);
+    box-shadow: 0 5px 14px rgba(88, 96, 155, 0.12);
+}
+.small-text{
+    margin-top: 0.4rem;
+    color: #9a9eaa;
+    font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 0.75rem;
+    font-weight: normal;
+    font-style: italic;
+}
