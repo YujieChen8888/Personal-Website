@@ -97,6 +97,26 @@
     "citation": "Yikai Lu, Yujie Chen, and Tongxin Li. PEARL: A Physics-Enhanced Adaptive Residual Learning Framework for PV Modeling. 2026 IEEE PES International Meeting (PES IM), pp. 1-5, 2026."
   },
   {
+    "id": "caught-in-the-story",
+    "image": "assets/img/papers/caught-in-the-story.png",
+    "title": "Caught in the Story: Narrative Captivity in Multi-turn LLMs Conversation",
+    "authors": [
+      { "text": "Yuhe Wu, Guangyu Wang, " },
+      { "text": "Yujie Chen", "strong": true },
+      { "text": ", Jiatong Zhang, Yuran Chen, Yutong Zhang, Xiyin Cheng, Wenpeng Cao, Zhuang Liu, and Guang Zhang" }
+    ],
+    "venue": "EMNLP Findings 2026",
+    "venueType": "conference",
+    "tags": ["Large Language Models", "Narrative Captivity", "Trustworthy AI"],
+    "link": "https://aclanthology.org/2026.findings-emnlp.372/",
+    "links": [
+      { "label": "Project", "url": "https://emnlp-cis.site/" },
+      { "label": "Code", "url": "https://github.com/Kzczc/EMNLP2026-Caught-in-the-Story" },
+      { "label": "arXiv", "url": "https://arxiv.org/abs/2609.03407" }
+    ],
+    "citation": "Yuhe Wu, Guangyu Wang, Yujie Chen, Jiatong Zhang, Yuran Chen, Yutong Zhang, Xiyin Cheng, Wenpeng Cao, Zhuang Liu, and Guang Zhang. Caught in the Story: Narrative Captivity in Multi-turn LLMs Conversation. Findings of the Association for Computational Linguistics: EMNLP 2026, pp. 7829-7864, 2026."
+  },
+  {
     "id": "prism",
     "image": "assets/img/papers/prism-llm-hallucinations.png",
     "title": "PRISM: Probing Reasoning, Instruction, and Source Memory in LLM Hallucinations",

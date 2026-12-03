@@ -8,13 +8,15 @@
       { "text": "." }
     ],
     [
-      { "text": "I work on " },
-      { "text": "learning-based forecasting for energy systems and markets", "strong": true },
-      { "text": ", with recent research spanning photovoltaic power forecasting, electricity price forecasting, crude oil forecasting, hybrid physical-data models, and trustworthy evaluation of large language models." }
+      { "text": "My research focuses on " },
+      { "text": "artificial intelligence for power systems", "strong": true },
+      { "text": ", particularly forecasting and decision-making. More broadly, I am interested in " },
+      { "text": "time-series forecasting and large language models", "strong": true },
+      { "text": ", including their reliability in real-world applications." }
     ],
     [
       { "text": "Research Interests: ", "strong": true },
-      { "text": "Energy forecasting, time-series learning, electricity markets, trustworthy AI, and hybrid physical-data modeling." }
+      { "text": "AI for Power Systems, Time-Series Forecasting, Decision-Making, and Large Language Models." }
     ]
   ]
 }

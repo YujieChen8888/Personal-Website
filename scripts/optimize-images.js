@@ -4,6 +4,7 @@ import { readFile } from 'node:fs/promises';
 import sharp from 'sharp';
 
 const images = new Set([
+  'img/papers/caught-in-the-story.png',
   'img/papers/counterfactual-load-forecasting.png',
   'img/papers/electricity-price-review.png',
   'img/papers/mrinn-model.png',
